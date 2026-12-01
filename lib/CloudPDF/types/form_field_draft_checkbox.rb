@@ -17,7 +17,11 @@ module CloudPDF
 
       field :group_id, -> { String }, optional: true, nullable: false, api_name: "groupId"
 
+      field :assignment, -> { CloudPDF::Types::FieldAssignment }, optional: true, nullable: false
+
       field :purpose, -> { String }, optional: true, nullable: false
+
+      field :placeholder, -> { String }, optional: true, nullable: false
 
       field :actions, -> { CloudPDF::Types::FieldActionsPatch }, optional: true, nullable: false
 

@@ -33,6 +33,8 @@ module CloudPDF
 
       member -> { CloudPDF::Types::ChangeItemFormsCopy }, key: "FORMS_COPY"
 
+      member -> { CloudPDF::Types::ChangeItemFormsRepeat }, key: "FORMS_REPEAT"
+
       member -> { CloudPDF::Types::ChangeItemFormsUpdate }, key: "FORMS_UPDATE"
 
       member -> { CloudPDF::Types::ChangeItemFormsDelete }, key: "FORMS_DELETE"
@@ -40,6 +42,8 @@ module CloudPDF
       member -> { CloudPDF::Types::ChangeItemFormsRestore }, key: "FORMS_RESTORE"
 
       member -> { CloudPDF::Types::ChangeItemFormsSetSignatureAppearance }, key: "FORMS_SET_SIGNATURE_APPEARANCE"
+
+      member -> { CloudPDF::Types::ChangeItemFormsSetButtonImage }, key: "FORMS_SET_BUTTON_IMAGE"
 
       member -> { CloudPDF::Types::ChangeItemFormsAddWidget }, key: "FORMS_ADD_WIDGET"
 
