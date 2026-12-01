@@ -93,6 +93,8 @@ module CloudPDF
 
       field :check_style, -> { CloudPDF::Types::WidgetAnnotationCheckStyle }, optional: false, nullable: true, api_name: "checkStyle"
 
+      field :layout, -> { CloudPDF::Types::WidgetAnnotationLayout }, optional: false, nullable: true
+
       field :field, -> { CloudPDF::Types::FormFieldRef }, optional: false, nullable: true
 
       field :field_kind, -> { CloudPDF::Types::WidgetAnnotationFieldKind }, optional: false, nullable: false, api_name: "fieldKind"

@@ -27,7 +27,13 @@ module CloudPDF
 
       field :group_id, -> { String }, optional: false, nullable: true, api_name: "groupId"
 
+      field :assignment, -> { CloudPDF::Types::FieldAssignment }, optional: false, nullable: false
+
+      field :locked_by, -> { CloudPDF::Types::FieldSignatureLock }, optional: false, nullable: true, api_name: "lockedBy"
+
       field :purpose, -> { String }, optional: false, nullable: true
+
+      field :placeholder, -> { String }, optional: false, nullable: true
 
       field :created_by, -> { String }, optional: false, nullable: true, api_name: "createdBy"
 
@@ -48,6 +54,8 @@ module CloudPDF
       field :radios_in_unison, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "radiosInUnison"
 
       field :no_toggle_to_off, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "noToggleToOff"
+
+      field :has_values_list, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "hasValuesList"
     end
   end
 end

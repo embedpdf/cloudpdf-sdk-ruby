@@ -29,6 +29,8 @@ module CloudPDF
 
       member -> { CloudPDF::Types::ChangeOpFormsCopy }, key: "FORMS_COPY"
 
+      member -> { CloudPDF::Types::ChangeOpFormsRepeat }, key: "FORMS_REPEAT"
+
       member -> { CloudPDF::Types::ChangeOpFormsUpdate }, key: "FORMS_UPDATE"
 
       member -> { CloudPDF::Types::ChangeOpFormsDelete }, key: "FORMS_DELETE"
@@ -46,6 +48,8 @@ module CloudPDF
       member -> { CloudPDF::Types::ChangeOpFormsUpdateWidget }, key: "FORMS_UPDATE_WIDGET"
 
       member -> { CloudPDF::Types::ChangeOpFormsSetSignatureAppearance }, key: "FORMS_SET_SIGNATURE_APPEARANCE"
+
+      member -> { CloudPDF::Types::ChangeOpFormsSetButtonImage }, key: "FORMS_SET_BUTTON_IMAGE"
 
       member -> { CloudPDF::Types::ChangeOpMetadataUpdate }, key: "METADATA_UPDATE"
 

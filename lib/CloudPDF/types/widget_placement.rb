@@ -36,6 +36,8 @@ module CloudPDF
       field :caption, -> { String }, optional: true, nullable: false
 
       field :check_style, -> { CloudPDF::Types::WidgetPlacementCheckStyle }, optional: true, nullable: false, api_name: "checkStyle"
+
+      field :layout, -> { CloudPDF::Types::WidgetPlacementLayout }, optional: true, nullable: false
     end
   end
 end

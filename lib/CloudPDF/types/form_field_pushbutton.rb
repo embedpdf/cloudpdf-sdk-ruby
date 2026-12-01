@@ -27,7 +27,13 @@ module CloudPDF
 
       field :group_id, -> { String }, optional: false, nullable: true, api_name: "groupId"
 
+      field :assignment, -> { CloudPDF::Types::FieldAssignment }, optional: false, nullable: false
+
+      field :locked_by, -> { CloudPDF::Types::FieldSignatureLock }, optional: false, nullable: true, api_name: "lockedBy"
+
       field :purpose, -> { String }, optional: false, nullable: true
+
+      field :placeholder, -> { String }, optional: false, nullable: true
 
       field :created_by, -> { String }, optional: false, nullable: true, api_name: "createdBy"
 
@@ -42,6 +48,10 @@ module CloudPDF
       field :imported_by, -> { String }, optional: false, nullable: true, api_name: "importedBy"
 
       field :widgets, -> { Internal::Types::Array[CloudPDF::Types::FormWidget] }, optional: false, nullable: false
+
+      field :has_image, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "hasImage"
+
+      field :takes_image, -> { Internal::Types::Boolean }, optional: false, nullable: false, api_name: "takesImage"
     end
   end
 end
