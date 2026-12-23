@@ -13,7 +13,7 @@ module CloudPDF
         headers: {
           "X-Fern-Language" => "Ruby",
           Authorization: "Bearer #{token}",
-          "EmbedPDF-Version" => "3.9"
+          "EmbedPDF-Version" => "3.10"
         },
         max_retries: max_retries
       )
